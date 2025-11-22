@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".second_activity"
+    android:orientation="vertical"
+    android:background="@color/blue">
+
+    <TextView
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="@string/main_name"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="30dp"
+        />
+        <EditText
+            android:layout_width="320dp"
+            android:layout_height="40dp"
+            android:background="@drawable/edittext_shape"
+            android:text="@string/vvod"
+            android:textColor="@color/gray"
+            android:padding="10dp"
+            android:gravity="start"
+            android:layout_marginTop="150dp"
+            android:layout_marginStart="50dp"
+
+            />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/iz"
+        android:textColor="@color/white"
+        android:textStyle="normal"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="10dp"
+        android:textSize="16sp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/V"
+        android:textColor="@color/white"
+        android:textStyle="normal"
+        android:layout_marginStart="150dp"
+        android:layout_marginTop="10dp"
+        android:textSize="16sp"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <EditText
+            android:layout_width="150dp"
+            android:layout_height="40dp"
+            android:background="@drawable/edittext_shape"
+            android:layout_marginStart="50dp"
+            android:text="@string/bait"
+            android:textColor="@color/gray"
+            android:gravity="start"
+            android:padding="10dp"/>
+        <EditText
+            android:layout_width="150dp"
+            android:layout_height="40dp"
+            android:background="@drawable/edittext_shape"
+            android:layout_marginStart="20dp"
+            android:text="@string/kbait"
+            android:textColor="@color/gray"
+            android:gravity="start"
+            android:padding="10dp"/>
+    </LinearLayout>
+    <TextView
+        android:layout_width="320dp"
+        android:layout_height="40dp"
+        android:background="@drawable/edittext_shape"
+        android:text="@string/result"
+        android:textColor="@color/gray"
+        android:padding="10dp"
+        android:gravity="start"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="50dp"
+
+        />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:text="@string/vichislit"
+        android:background="@drawable/btn_shape"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginStart="130dp"
+        android:layout_marginTop="200dp"
+        android:id="@+id/next_btn"
+
+
+        >
+
+    </androidx.appcompat.widget.AppCompatButton>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LinearLayout>

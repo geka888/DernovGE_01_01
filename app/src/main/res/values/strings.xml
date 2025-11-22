@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">DernovGE_01_01</string>
+    <string name="main_name">Конвертер единиц информации</string>
+    <string name="start">Начать</string>
+    <string name="vvod">Введите число</string>
+    <string name="bait">Байт</string>
+    <string name="kbait">Килобайт</string>
+    <string name="result">Результат</string>
+    <string name="vichislit">Вычислить</string>
+    <string name="iz">Из</string>
+    <string name="V">В</string>
+    <string name="backbtn">Вернуться</string>
+
+
+</resources>
